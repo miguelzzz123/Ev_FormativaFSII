@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Reflexiones</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="consejos.html">Consejos Éticos</a></li>
+            <li><a href="casos.html">Casos de Estudio</a></li>
+            <li><a href="reflexiones.html">Reflexiones</a></li>
+            <li><a href="recursos.html">Recursos y Enlaces</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h1>Reflexiones</h1>
+        <form id="form-reflexion">
+            <label for="mensaje">Escribe tu reflexión sobre el uso ético de la IA:</label><br>
+            <textarea id="mensaje" name="mensaje" rows="4" cols="50"></textarea><br>
+            <button type="submit">Guardar reflexión</button>
+        </form>
+        <h2>Reflexiones guardadas</h2>
+        <ul id="lista-reflexiones"></ul>
+        <button id="borrar-reflexiones">Borrar mensajes</button>
+    </main>
+    <script src="reflexiones.js"></script>
+</body>
+</html>

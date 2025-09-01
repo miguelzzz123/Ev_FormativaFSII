@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Casos de Estudio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="consejos.html">Consejos Éticos</a></li>
+            <li><a href="casos.html">Casos de Estudio</a></li>
+            <li><a href="reflexiones.html">Reflexiones</a></li>
+            <li><a href="recursos.html">Recursos y Enlaces</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h1>Casos de Estudio</h1>
+        <p>Ejemplos de situaciones donde el uso de IA fue positivo o negativo.</p>
+        <ul>
+            <li><a href="#" onclick="mostrarModal('caso1')">Caso 1: Uso responsable de IA en educación</a></li>
+            <li><a href="#" onclick="mostrarModal('caso2')">Caso 2: Plagio académico con IA</a></li>
+        </ul>
+        <div id="modal" style="display:none;">
+            <div id="modal-content"></div>
+            <button onclick="cerrarModal()">Cerrar</button>
+        </div>
+    </main>
+    <script src="casos.js"></script>
+</body>
+</html>
